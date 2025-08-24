@@ -110,3 +110,5 @@ function concatenationProcess(init) {
   const s1 = init.splice( init.slice(1).reduce( (acc,v,i) => v.length<=init[acc].length ? i+1 : acc , 0 ), 1 );
   return concatenationProcess(init.concat(s0+s1));
 }
+
+// or 
