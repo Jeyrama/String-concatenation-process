@@ -103,3 +103,10 @@ return this element
 
 
 // Solution
+
+function concatenationProcess(init) {
+  if ( init.length===1 ) return init[0];
+  const s0 = init.splice( init.slice(1).reduce( (acc,v,i) => v.length<init[acc].length ? i+1 : acc , 0 ), 1 );
+  const s1 = init.splice( init.slice(1).reduce( (acc,v,i) => v.length<=init[acc].length ? i+1 : acc , 0 ), 1 );
+  return concatenationProcess(init.concat(s0+s1));
+}
