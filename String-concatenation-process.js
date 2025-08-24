@@ -112,3 +112,14 @@ function concatenationProcess(init) {
 }
 
 // or 
+
+function concatenationProcess(arr){
+  arr = arr.slice();
+  while(arr.length-1) arr.push( getMin(arr,0) + getMin(arr,1) );
+  return arr.pop();
+}
+
+const getMin=(arr,right,m=Infinity,i)=>{
+  arr.forEach((v,j)=>{if(right?v.length<=m:v.length<m){ i=j; m=v.length; }})
+  return arr.splice(i,1)[0];
+}
