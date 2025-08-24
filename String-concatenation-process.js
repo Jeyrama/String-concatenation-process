@@ -100,3 +100,6 @@ to the right end of the array---> ["abcaaaabccqwaz"]
 
 return this element
 */
+
+
+// Solution
